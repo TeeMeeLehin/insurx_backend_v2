@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+sqlmodel
+asyncpg
+pydantic
+pydantic-settings
+python-dotenv
+google-genai
+httpx
+supabase
+pyjwt
+passlib[argon2]
+openai
+fpdf2

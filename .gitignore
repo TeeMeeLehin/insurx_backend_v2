@@ -1,0 +1,6 @@
+.env
+README_FASTAPI.md
+venv
+verify_backend.py
+schema.sql
+inspect_schema.py
