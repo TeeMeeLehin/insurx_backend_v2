@@ -7,7 +7,7 @@ from fastapi.exceptions import RequestValidationError
 
 from .config import settings
 # from .database import init_db
-from .routers import auth, monitoring, assessment, payment
+from .routers import auth, monitoring, assessment, payment, user
 
 # Logging Configuration
 logging.basicConfig(
@@ -61,6 +61,7 @@ app.include_router(auth.router)
 app.include_router(monitoring.router)
 app.include_router(assessment.router)
 app.include_router(payment.router)
+app.include_router(user.router)
 
 @app.get("/")
 async def root():
